@@ -8,24 +8,24 @@ Let's start with a brief introduction of each control:
 
 The NumericBox ensures that only numbers can be typed into the specified input field.
 
-[Learn](NumericBox.md)
+[Learn](NumericBox)
 
 ## SearchBox
 
 This is the 'AutoComplete' control of Duna.js. As soon as the user is typing the control uses the provided source to search the matches.
 
-[Learn](SearchBox.md)
+[Learn](SearchBox)
 
 ## MaskEdit
 
 Allows format a input text to accept particular formats such as phone number, postal code, car plates etc.
 
-[Learn](MaskEdit.md)
+[Learn](MaskEdit)
 
 ## Limiter
 
 A simple character counter to use with **input texts** and **textarea** elements
 
-[Learn](Limiter.md)
+[Learn](Limiter)
 
 The project also includes examples for all the available controls that can be found in the **examples** folder.
