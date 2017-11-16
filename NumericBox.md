@@ -33,7 +33,7 @@ All available options:
 
 ### scale
 
-Optional; Default: <span style='color: teal'>***0***</span>
+Optional; Default: ```***0***```
 
 Enables decimal separator and represents the number of digits.
 
@@ -48,7 +48,7 @@ e.g.:
 
 ### decimalSeparator
 
-Optional; Default: <span style='color: teal;'>**.**</span> <span style="color: grey;">*(point)*</span>
+Optional; Default: <span style='color: teal;'>**.**``` <span style="color: grey;">*(point)*```
 
 The character used to represent the decimal point.
 
@@ -61,7 +61,7 @@ e.g.:
 
 ### groupingSeparator
 
-Optional; Default: <span style='color: teal'>**,**</span> <span style="color: grey;">*(comma)*</span>
+Optional; Default: ```**,**``` <span style="color: grey;">*(comma)*```
 
 The character used to represent the number groups.
 
@@ -74,9 +74,9 @@ e.g.:
 
 ### format
 
-Optional; Default: <span style='color: teal'>['-n', 'n', 'n']</span>
+Optional; Default: ```['-n', 'n', 'n']```
 
-The array represents the [ <span style='color: red'>negative</span>, <span style='color: blue'>positive</span>, zero ] formats.
+The array represents the [ <span style='color: red'>negative```, <span style='color: blue'>positive```, zero ] formats.
 
 The 'zero format' is not required and when not defined it assumes the 'positive format'.
 
@@ -95,7 +95,7 @@ e.g.:
 
 ### placeholder
 
-Optional, Default: <span style='color: teal'>n</span>
+Optional, Default: ```n```
 
 The placeholder represents the character that should be replaced on the format by the typed number.
 
@@ -108,7 +108,7 @@ e.g.:
 
 ### nullable
 
-Optional, Default: <span style='color: teal'>false</span>
+Optional, Default: ```false```
 
 By default the NumericBox does not allow empty values. It fills the value with 0 when it is empty.
 
@@ -125,7 +125,7 @@ e.g.:
 
 ### min
 
-Optional, Default: <span style='color: teal'>undefined</span>
+Optional, Default: ```undefined```
 
 Determines the minimum value allowed. If the typed value is less than minimum it assumes the minimum.
 
@@ -138,7 +138,7 @@ e.g.:
 
 ### max
 
-Optional, Default: <span style='color: teal'>undefined</span>
+Optional, Default: ```undefined```
 
 Determines the maximum value allowed. If the typed value is greater than maximum it assumes the maximum.
 
@@ -172,9 +172,9 @@ The follow object:
 }
 ```
 
-<span style='color: teal'>*value*</span> represents the raw numeric value of the input field.
+```*value*``` represents the raw numeric value of the input field.
 
-<span style='color: teal'>*inputValue*</span> represents the number that the user actually typed in.
+```*inputValue*``` represents the number that the user actually typed in.
 
 In almost all cases these two properties will have the same value.
 
@@ -209,6 +209,6 @@ The follow object:
 }
 ```
 
-<span style='color: teal'>*value*</span> represents the raw numeric value of the input field.
+```*value*``` represents the raw numeric value of the input field.
 
-<span style='color: teal'>*text*</span> represents the current value of the input field.
+```*text*``` represents the current value of the input field.

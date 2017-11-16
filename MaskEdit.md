@@ -29,7 +29,7 @@ All available options:
 
 ### format
 
-<span style="color: brown">Required</span>
+```Required```
 
 The format to be applied on the input field based on the MaskEdit.options.translation.
 
@@ -37,7 +37,7 @@ For examples, see _options_.**translation**.
 
 ### placeholder
 
-Optional; Default: <span style='color: teal'>undefined</span> *(the placeholder will be what is specified in format option)*.
+Optional; Default: <span style='color: teal'>undefined``` *(the placeholder will be what is specified in format option)*.
 
 When the MaskEdit is initialized the HTML placeholder attribute is replaced by the format provided.
 
@@ -45,7 +45,7 @@ This behavior can be overrided be setting a value to this property.
 
 ### translation
 
-Optional; Default: <span style='color: teal;'>```{ [key: string]: MaskEditTranslation }```</span>
+Optional; Default: <span style='color: teal;'>```{ [key: string]: MaskEditTranslation }``````
 
 ```ts
 {
@@ -59,9 +59,9 @@ Optional; Default: <span style='color: teal;'>```{ [key: string]: MaskEditTransl
 
 Translation is what determines which character is accepted on the specified position of the format.
 
-<span style='color: teal'>test</span> is the regular expression or function that will test the input character.
+<span style='color: teal'>test``` is the regular expression or function that will test the input character.
 
-<span style='color: teal'>transform</span> is an optional function that will by applied to the character after it's be accepted.
+<span style='color: teal'>transform``` is an optional function that will by applied to the character after it's be accepted.
 
 e.g.:
 
@@ -97,13 +97,13 @@ duna.ui.MaskEdit.from("#elem", {
 
 ### allowPartial
 
-Optional, Default: <span style="color: teal">false</span>
+Optional, Default: ```false```
 
 By default, when the user does not completes the typing of the required format, the input field is cleaned on the blur event. The **allowPartial** option does not clean the input.
 
 ### shifter
 
-Optional, Default: <span style="color: teal">_</span>
+Optional, Default: ```_```
 
 The shifter is a character that replaces the one that is being deleted by the user.
 
@@ -113,9 +113,9 @@ e.g.:
 
 |shifter|value          |deleted characters                                                                             |result on input field
 |---    |---            |---                                                                                            |---
-|_      |(555) 765-4321 |(555) <span style='color: darkred'>**765**</span>-4321                                         |(555) ___-4321
-|*      |(555) 765-4321 |(555) <span style='color: darkred'>**765**</span>-<span style='color: darkred'>**43**</span>21 |(555) ***-**21
-|_      |(555) 765-4321 |(555) 765-4<span style='color: darkred'>**321**</span>                                         |(555) 765-4
+|_      |(555) 765-4321 |(555) ```**765**```-4321                                         |(555) ___-4321
+|*      |(555) 765-4321 |(555) ```**765**```-```**43**```21 |(555) ***-**21
+|_      |(555) 765-4321 |(555) 765-4```**321**```                                         |(555) 765-4
 
 ## Callbacks
 
@@ -140,9 +140,9 @@ The follow object:
 }
 ```
 
-<span style="color: teal">value</span> is the current value in the input field.
+```value``` is the current value in the input field.
 
-<span style="color: teal">rawValue</span> is the current value without the format.
+```rawValue``` is the current value without the format.
 
 e.g.:
 
