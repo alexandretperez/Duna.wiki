@@ -90,6 +90,12 @@ Optional, Default: ```false```
 
 Indicates whether the tooltip should be created/displayed as soon as the element get focused.
 
+### root
+
+Optional, Default: ```undefined```
+
+A selector to the element that should be used as a base element to calculate the position of the *tooltip element*.
+
 ## Callbacks
 
 ### onCreate
