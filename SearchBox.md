@@ -44,7 +44,7 @@ All available options:
 
 ```Required```
 
-Can be a string, an array of a function that should return Promise.
+Can be a string, an array or a function that should return Promise.
 
 - When *string*, it represents be URL to be requested. The *${query}* pattern is replaced by what the user is typing.
 
