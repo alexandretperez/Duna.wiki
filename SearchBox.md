@@ -53,7 +53,7 @@ Can be a string, an array or a function that must return a Promise.
     ```javascript
     "/api/countries/search/${query}"
     ```
-    Then you can use the it to filter you data on the server side.
+    Then you can use it to filter you data on the server side.
 - When *array*, the source is considered static and performed only in the client side.
 - When *function* (which need returns an object like *Promise*), allows you to use your own XMLHttpRequest implementation or use one of your favorite libraries such as *axios*, *jQuery.ajax*, *angular.http*, etc. 
 
